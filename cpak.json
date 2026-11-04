@@ -4,7 +4,7 @@
   "name": "Protontricks",
   "description": "Manage Winetricks verbs for Proton prefixes.",
   "version": "1.14.1",
-  "image": "ghcr.io/containerpak/protontricks@sha256:7577cad7621573665c5b5e3c0c495314a38cc7b3c52914b206465e3450d3610f",
+  "image": "ghcr.io/containerpak/protontricks@sha256:a64ea5ec250af6a47ce37f725f82de3bdfcff4fb893ecc63eb8e994b151b1e9f",
   "binaries": [
     "/usr/local/bin/protontricks"
   ],
